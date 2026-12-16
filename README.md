@@ -33,23 +33,22 @@
 
 ### 🚀 About Me
 
-I'm a passionate **Frontend Developer** specializing in **React**, **Next.js**, and **TypeScript**, with experience building scalable, responsive, and production-ready web applications.
+I'm a **Front-End Developer** specializing in **React, Next.js, and TypeScript**, passionate about building modern, scalable, and responsive web applications.
 
-I enjoy transforming complex ideas into intuitive user experiences while writing clean, maintainable, and reusable code.
+I enjoy transforming complex ideas into intuitive user experiences while focusing on clean code, maintainable architecture, and performance.
 
-Recently, I've expanded into **Full-Stack Development**, building complete applications with modern backend technologies, authentication systems, databases, and RESTful APIs.
+Beyond frontend development, I'm expanding my skills into **Full-Stack Engineering, DevOps, and Software Infrastructure** to understand the complete software development lifecycle — from writing code to containerization, automation, deployment, and production environments.
 
-- 💻 **Frontend:** HTML | CSS | JavaScript (ES6+) | TypeScript | React | Next.js | Tailwind CSS | Bootstrap | Framer Motion
+**My Technical Focus:**
 
-- ⚙️ **Backend:** Node.js | Express.js | Prisma ORM | PostgreSQL | JWT Authentication | REST APIs
-
+- 💻 **Frontend Development:** HTML | CSS | JavaScript | TypeScript | React | Next.js | Tailwind CSS | Bootstrap | Framer Motion
+- ⚙️ **Backend Development:** Node.js | Express.js | Prisma ORM | PostgreSQL | JWT Authentication | REST APIs
 - 🧠 **State Management:** Context API | Redux Toolkit | Zustand | TanStack Query
-
 - 📋 **Forms & Validation:** React Hook Form | Zod | Yup
-
-- ☁️ **Cloud & Deployment:** Cloudinary | Supabase | Vercel
-
-- 🎯 **Currently Exploring:** System Design, Software Architecture, DevOps, CI/CD, and Performance Optimization
+- 🐳 **Containerization:** Docker | Docker Compose
+- 🔄 **CI/CD & Automation:** Git | GitHub Actions | Continuous Integration | Continuous Deployment
+- 🐧 **Operating Systems & Infrastructure:** Linux | Command Line | Server Fundamentals
+- ☁️ **Cloud & Deployment:** Vercel | Railway | Render | Cloudinary | Supabase | VPS
 
 ---
 
