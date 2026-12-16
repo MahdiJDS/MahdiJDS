@@ -1,9 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,25:111827,50:312e81,75:7c3aed,100:06b6d4&height=300&section=header&text=Mahdi%20Jahed&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Building%20Modern%20Web%20Experiences%20%E2%9C%A8&descAlignY=60&descSize=22&descColor=e0e7ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,25:111827,50:312e81,75:7c3aed,100:06b6d4&height=300&section=header&text=Mahdi%20Jahed&fontSize=80&fontColor=ffffff&animation=twinkling"/>
 
 
-<h3 align="center">Front-End Developer | React, Next.js & TypeScript | Exploring Full-Stack Development | Building Modern Web Experiences</h3>
+<a href="https://mahdijds.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=06B6D4&center=true&vCenter=true&width=760&height=50&lines=Building+Modern+Web+Experiences+%E2%9C%A8;React+%C2%B7+Next.js+%C2%B7+TypeScript;Exploring+Full-Stack+%26+DevOps+%F0%9F%9A%80;Clean+Code+%C2%B7+Scalable+Architecture+%C2%B7+Performance" alt="Typing SVG"/>
+</a>
 
 <p align="center">
   <strong>مهدی جاهد دیزجی &nbsp;·&nbsp; Mahdi Jahed Dizaji</strong>
