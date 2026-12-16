@@ -52,6 +52,21 @@ Beyond frontend development, I'm expanding my skills into **Full-Stack Engineeri
 
 ---
 
+### 🌱 Currently Learning & Improving
+
+I'm continuously improving my engineering skills beyond application development, with a focus on building, automating, and deploying reliable software systems.
+I believe software engineering is a continuous learning process. Alongside building applications, 
+I'm actively strengthening my practical experience in:
+
+- 🐳 **Docker & Containerization:** Working with Dockerfiles, images, containers, volumes, networks, and Docker Compose.
+- 🔄 **GitHub Actions & CI/CD:** Designing automated workflows for testing, building, validating, and deploying applications.
+- 🚀 **Deployment & Production:** mproving my knowledge of Linux environments, processes, permissions, services, networking, and server configuration.
+- 🐧 **Linux & Server Administration:** Working with Linux environments, shell commands, permissions, processes, services, networking, and server fundamentals.
+- 🏗️ **Software Architecture:** Improving application structure, separation of concerns, scalability, maintainability, and system design.
+- ⚡ **Performance & Optimization:** Exploring frontend performance, caching, efficient rendering, and backend optimization.
+
+---
+
 ### 🌱 Future Vision
 I’m currently deepening my knowledge of scalable frontend architecture and modern full-stack development.
 
