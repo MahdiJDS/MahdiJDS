@@ -184,6 +184,15 @@ A production-ready real estate platform built with modern web technologies.
 
 ---
 
+## 📊 GitHub Statistics
+<div align="center" display="flex">
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MahdiJDS&theme=gruvbox&animation=sequence)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MahdiJDS&theme=gruvbox&animation=sequence)
+
+---
+
 <h2 align="center">
   🐍 GitHub Contribution Snake
 </h2>
